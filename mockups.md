@@ -1,3 +1,175 @@
-<img width="1310" height="3482" alt="requirements" src="https://github.com/user-attachments/assets/df8967de-2504-475a-aeeb-da9508e26eea" />
-<img width="9400" height="12487" alt="flow" src="https://github.com/user-attachments/assets/b04d5417-5730-49c2-af50-5bb133b2e5a7" />
-<img width="2700" height="17099" alt="mockups and dialogs" src="https://github.com/user-attachments/assets/2f57f95c-af4a-44ac-b37e-0ea7a3fd9223" />
+# User Interface Mockups
+
+CampLot UI mockups and storyboards, made in Figma (Material Design 3, Android).
+Screens are labelled S01 to S21 and storyboards F1 to F9. Each screen and flow lists the user stories it covers.
+
+---
+
+## Screen Descriptions
+
+### Entrant Screens (S01 to S11)
+S01 Welcome, S02/S03 Explore (search and results), S04 Campsite details, S06 My lotteries, S07 Notifications, S08 Choose campsite and dates, S09 Reservation confirmation, S10 My reservations, S10b Reservation details, S10c Rate your stay, S11 Profile and settings.
+
+<img alt="Entrant screens S01 to S11" src="PASTE_LINK" />
+
+### Extra Entrant Screens and Accessibility (WOW feature)
+S02b Search filters, S04b Campsite location map, S05 QR code scanner, S06b Joined waiting list, S08b Review and accept rules, S11b Accessibility settings, S11c Accessibility applied.
+
+<img alt="Extra entrant screens and accessibility" src="PASTE_LINK" />
+
+### Campsite Owner Screens (S12 to S18)
+S12 Owner dashboard, S13 Add or edit campsite, S14 Campsite details and QR code, S15 Create or edit lottery, S16 Lottery management, S17 Owner reservations, S18 Owner notifications.
+
+<img alt="Owner screens S12 to S18" src="PASTE_LINK" />
+
+### Admin Screens (S19 to S20)
+S19 Browse and remove campsites, profiles and images. S20 Notification and message logs.
+
+<img alt="Admin screens S19 to S20" src="PASTE_LINK" />
+
+### Dialogs and States (S21)
+All confirmation dialogs, error states and alternate outcomes (19 states).
+
+<img alt="S21 dialogs and states" src="PASTE_LINK" />
+
+---
+
+## Storyboard Use Case Flows
+
+### F1 Campsite Discovery
+Search → Filters → Results → Campsite Details → Map. Also QR Scanner → Campsite Details.
+Alternatives: no results, invalid QR code.
+User stories: US 01.01.01, 01.01.02, 01.01.03, 01.01.04, 01.01.05, 01.12.01
+
+<img alt="F1 Campsite Discovery" src="PASTE_LINK" />
+
+### F2 Join Waiting List
+Campsite Details → Join → Joined → My Lotteries → Leave.
+Alternatives: waiting list full, registration closed.
+User stories: US 01.01.06, 01.02.01, 01.02.02, 02.04.07, 02.05.01
+
+<img alt="F2 Join Waiting List" src="PASTE_LINK" />
+
+### F3 Lottery and Booking
+Registration ends → Automatic draw → Winner notification → Choose dates → Accept rules → Confirm reservation.
+Alternatives: not selected, offer expired, offer declined, dates already booked.
+User stories: US 02.05.01, 01.03.01, 01.03.02, 01.04.01, 01.04.02, 01.04.03, 02.11.01, 01.05.01, 01.05.02
+
+<img alt="F3 Lottery and Booking" src="PASTE_LINK" />
+
+### F4 Reservation Management
+My Reservations → Reservation Details → Cancel → Confirmation.
+Alternatives: keep reservation, download CSV.
+User stories: US 01.06.01, 01.06.02, 01.07.01, 01.07.02
+
+<img alt="F4 Reservation Management" src="PASTE_LINK" />
+
+### F5 Profile and Accessibility
+Profile → Edit details → Save. Profile → Accessibility settings → Preview → Save.
+Also: turn off notifications, delete profile.
+User stories: US 01.07.03, 01.08.01, 01.09.01, 01.10.01, 01.11.01, WOW Accessibility Mode
+
+<img alt="F5 Profile and Accessibility" src="PASTE_LINK" />
+
+### F6 Owner Creates Campsite
+Owner Dashboard → Add Campsite → Enter Details → Save → View Campsite → Generate QR.
+Alternative: required field missing.
+User stories: US 02.01.01, 02.01.02, 02.01.04, 02.02.01, 02.03.01
+
+<img alt="F6 Owner Creates Campsite" src="PASTE_LINK" />
+
+### F7 Owner Creates Lottery
+Owner Dashboard → Create Lottery → Select Campsites → Set Periods → Set Winner Count → Publish → Waiting List → Automatic Draw → Winners List.
+Alternative: fewer entrants than winners.
+User stories: US 02.04.01 to 02.04.07, 02.05.01, 02.09.01
+
+<img alt="F7 Owner Creates Lottery" src="PASTE_LINK" />
+
+### F8 Owner Manages Reservations
+Owner Reservations → View Booking → Reject → Confirm. Also Send Notice and Message Entrant.
+User stories: US 02.06.01, 02.07.01, 02.08.01, 02.10.01, 02.10.02, 02.12.01
+
+<img alt="F8 Owner Manages Reservations" src="PASTE_LINK" />
+
+### F9 Admin Moderation
+Browse Campsites → Select → Remove → Confirm. Also browse and remove profiles, view logs, switch roles.
+User stories: US 03.01.01, 03.02.01, 03.03.01, 03.04.01, 03.05.01, 03.06.01, 03.07.01, 03.08.01, 03.11.01, 03.12.01
+
+<img alt="F9 Admin Moderation" src="PASTE_LINK" />
+
+---
+
+## Requirements Coverage
+
+### Entrant (US 01)
+| User story | Requirement | Screens | Storyboard |
+|---|---|---|---|
+| US 01.01.01 | Search for campsites | S02, S02b | F1 |
+| US 01.01.02 | Filter by location, date and number of guests | S02b | F1 |
+| US 01.01.03 | See a list of campsites based on filters | S02, S21 #17 | F1 |
+| US 01.01.04 | See summary: name, location, max occupancy, rating | S02 | F1 |
+| US 01.01.05 | See details of a campsite | S04, S04b | F1 |
+| US 01.01.06 | Join an active lottery from campsite details | S04, S06b | F2 |
+| US 01.02.01 | Join the waiting list for a campsite lottery | S04, S06b, S06, S21 #1 | F2 |
+| US 01.02.02 | Leave the waiting list | S06, S21 #2 | F2 |
+| US 01.03.01 | Notification when I win the lottery | S07, S21 #5 | F3 |
+| US 01.03.02 | Notification when I lose the lottery | S07, S21 #6 | F3 |
+| US 01.04.01 | See available dates I can reserve after winning | S08, S21 #9 | F3 |
+| US 01.04.02 | Choose campsite and dates in a multiple campsite lottery | S08 | F3 |
+| US 01.04.03 | Decline a reservation offer | S07, S08, S21 #7, S21 #8 | F3 |
+| US 01.05.01 | Receive confirmation of my reservation | S09 | F3 |
+| US 01.05.02 | Receive reservation by notification or CSV | S09, S07 | F3 |
+| US 01.06.01 | View my active reservations | S10 | F4 |
+| US 01.06.02 | View my past reservations | S10 | F4 |
+| US 01.07.01 | Cancel my reservation | S10b, S21 #11 | F4 |
+| US 01.07.02 | Cancellation confirmation by notification or CSV | S10b, S21 #11 | F4 |
+| US 01.07.03 | Update name, email and phone on my profile | S11 | F5 |
+| US 01.08.01 | Delete my profile | S11, S21 #13 | F5 |
+| US 01.09.01 | Identified by device, no username or password | S01, S11 | F5 |
+| US 01.10.01 | Opt out of notifications | S11 | F5 |
+| US 01.11.01 | See app policy and guidelines | S01, S11 | F5 |
+| US 01.12.01 | View campsite details by scanning QR code | S05, S21 #15, S21 #16 | F1 |
+| US 01.13.01 | Give a rating for a campsite | S10, S10c | F4 |
+| WOW | Accessibility Mode: colour blind, text size, control size | S11b, S11c, S21 #19 | F5 |
+
+### Campsite Owner (US 02)
+| User story | Requirement | Screens | Storyboard |
+|---|---|---|---|
+| US 02.01.01 | Register my campsite with the app | S12, S13 | F6 |
+| US 02.01.02 | Provide name, location, description, occupancy, map location, optional image, tags | S13 | F6 |
+| US 02.01.03 | Update details about my campsite | S14, S13 | F6 |
+| US 02.01.04 | View details of my campsite | S14 | F6 |
+| US 02.02.01 | System generates a unique QR code linking to the campsite | S14 | F6 |
+| US 02.03.01 | View a list of my campsites | S12 | F6, F7 |
+| US 02.04.01 | List my campsite in a lottery for a certain period | S15 | F7 |
+| US 02.04.02 | List multiple campsites in one lottery | S15 | F7 |
+| US 02.04.03 | Set a registration period | S15 | F7 |
+| US 02.04.04 | Set a booking period | S15 | F7 |
+| US 02.04.05 | Set the number of lottery winners | S15 | F7 |
+| US 02.04.06 | Update my campsite lottery listing | S16, S15 | F7 |
+| US 02.04.07 | Optionally set a waitlist capacity | S15, S21 #3 | F7, F2 |
+| US 02.05.01 | System automatically draws winners after registration ends | S15, S16 | F7, F3 |
+| US 02.06.01 | View currently booked dates for my campsite | S17 | F8 |
+| US 02.07.01 | View active reservations | S17 | F8 |
+| US 02.07.02 | View past reservations | S17 | F8 |
+| US 02.07.03 | View cancelled reservations | S17 | F8 |
+| US 02.08.01 | Reject a reservation | S17, S21 #12 | F8 |
+| US 02.09.01 | View entrants on the lottery waitlist | S16 | F7 |
+| US 02.10.01 | Send notifications to waitlist entrants | S18 | F8 |
+| US 02.10.02 | View all notifications I have sent | S18 | F8 |
+| US 02.11.01 | Entrants confirm they read rules before reserving | S13, S08b, S21 #10 | F6, F3 |
+| US 02.12.01 | Message a user who is reserving my campsite | S18 | F8 |
+
+### Admin (US 03)
+| User story | Requirement | Screens | Storyboard |
+|---|---|---|---|
+| US 03.01.01 | Remove registered campsites | S19 Campsite Details, S21 | F9 |
+| US 03.02.01 | Remove profiles | S19 Profiles, S21 #14 | F9 |
+| US 03.03.01 | Remove images | S19 Campsite Details, S21 | F9 |
+| US 03.04.01 | Browse campsites | S19 Campsites | F9 |
+| US 03.05.01 | Browse profiles | S19 Profiles | F9 |
+| US 03.06.01 | Browse uploaded images | S19 Campsites, S19 Campsite Details | F9 |
+| US 03.07.01 | Remove campsite owners that violate policy | S19 Profiles, S21 #14 | F9 |
+| US 03.08.01 | Review logs of all notifications | S20 | F9 |
+| US 03.11.01 | Act as owner or entrant with admin profile | S19 profile menu | F9 |
+| US 03.12.01 | Review logs of owner to entrant messages | S20 | F9 |
