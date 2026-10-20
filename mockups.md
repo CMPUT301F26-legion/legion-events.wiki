@@ -2,6 +2,7 @@
 
 CampLot UI mockups and storyboards, made in Figma (Material Design 3, Android).
 Screens are labelled S01 to S21 and storyboards F1 to F9. Each screen and flow lists the user stories it covers.
+Click any image to open it at full size.
 
 ---
 
@@ -10,27 +11,27 @@ Screens are labelled S01 to S21 and storyboards F1 to F9. Each screen and flow l
 ### Entrant Screens (S01 to S11)
 S01 Welcome, S02/S03 Explore (search and results), S04 Campsite details, S06 My lotteries, S07 Notifications, S08 Choose campsite and dates, S09 Reservation confirmation, S10 My reservations, S10b Reservation details, S10c Rate your stay, S11 Profile and settings.
 
-<img alt="Entrant screens S01 to S11" src="PASTE_LINK" />
+<a href="https://github.com/user-attachments/assets/ef5d696c-09d7-4988-801c-a4e23621b285"><img alt="Entrant screens S01 to S11" src="https://github.com/user-attachments/assets/ef5d696c-09d7-4988-801c-a4e23621b285" /></a>
 
 ### Extra Entrant Screens and Accessibility (WOW feature)
 S02b Search filters, S04b Campsite location map, S05 QR code scanner, S06b Joined waiting list, S08b Review and accept rules, S11b Accessibility settings, S11c Accessibility applied.
 
-<img alt="Extra entrant screens and accessibility" src="PASTE_LINK" />
+<a href="https://github.com/user-attachments/assets/ebe34de7-0a7e-4c1a-a8c7-73ae48842c8e"><img alt="Extra entrant screens and accessibility" src="https://github.com/user-attachments/assets/ebe34de7-0a7e-4c1a-a8c7-73ae48842c8e" /></a>
 
 ### Campsite Owner Screens (S12 to S18)
 S12 Owner dashboard, S13 Add or edit campsite, S14 Campsite details and QR code, S15 Create or edit lottery, S16 Lottery management, S17 Owner reservations, S18 Owner notifications.
 
-<img alt="Owner screens S12 to S18" src="PASTE_LINK" />
+<a href="https://github.com/user-attachments/assets/14e37484-03af-438d-9f13-492ad3ff8429"><img alt="Owner screens S12 to S18" src="https://github.com/user-attachments/assets/14e37484-03af-438d-9f13-492ad3ff8429" /></a>
 
 ### Admin Screens (S19 to S20)
 S19 Browse and remove campsites, profiles and images. S20 Notification and message logs.
 
-<img alt="Admin screens S19 to S20" src="PASTE_LINK" />
+<a href="https://github.com/user-attachments/assets/04eb4671-43a4-4d4f-a6e3-7afac917e15b"><img alt="Admin screens S19 to S20" src="https://github.com/user-attachments/assets/04eb4671-43a4-4d4f-a6e3-7afac917e15b" /></a>
 
 ### Dialogs and States (S21)
 All confirmation dialogs, error states and alternate outcomes (19 states).
 
-<img alt="S21 dialogs and states" src="PASTE_LINK" />
+<a href="https://github.com/user-attachments/assets/39629cd6-ed2a-4b40-9a4c-c5b590261832"><img alt="S21 dialogs and states" src="https://github.com/user-attachments/assets/39629cd6-ed2a-4b40-9a4c-c5b590261832" /></a>
 
 ---
 
@@ -41,61 +42,61 @@ Search → Filters → Results → Campsite Details → Map. Also QR Scanner →
 Alternatives: no results, invalid QR code.
 User stories: US 01.01.01, 01.01.02, 01.01.03, 01.01.04, 01.01.05, 01.12.01
 
-<img alt="F1 Campsite Discovery" src="PASTE_LINK" />
+<a href="https://github.com/user-attachments/assets/435f2f67-5652-4df5-99f4-77bf075105a6"><img alt="F1 Campsite Discovery" src="https://github.com/user-attachments/assets/435f2f67-5652-4df5-99f4-77bf075105a6" /></a>
 
 ### F2 Join Waiting List
 Campsite Details → Join → Joined → My Lotteries → Leave.
 Alternatives: waiting list full, registration closed.
 User stories: US 01.01.06, 01.02.01, 01.02.02, 02.04.07, 02.05.01
 
-<img alt="F2 Join Waiting List" src="PASTE_LINK" />
+<a href="https://github.com/user-attachments/assets/6f583873-14ab-4bed-91af-816bb7e846e8"><img alt="F2 Join Waiting List" src="https://github.com/user-attachments/assets/6f583873-14ab-4bed-91af-816bb7e846e8" /></a>
 
 ### F3 Lottery and Booking
 Registration ends → Automatic draw → Winner notification → Choose dates → Accept rules → Confirm reservation.
 Alternatives: not selected, offer expired, offer declined, dates already booked.
 User stories: US 02.05.01, 01.03.01, 01.03.02, 01.04.01, 01.04.02, 01.04.03, 02.11.01, 01.05.01, 01.05.02
 
-<img alt="F3 Lottery and Booking" src="PASTE_LINK" />
+<a href="https://github.com/user-attachments/assets/0be47daf-17a8-453d-9bce-c4b2b3caacc7"><img alt="F3 Lottery and Booking" src="https://github.com/user-attachments/assets/0be47daf-17a8-453d-9bce-c4b2b3caacc7" /></a>
 
 ### F4 Reservation Management
 My Reservations → Reservation Details → Cancel → Confirmation.
 Alternatives: keep reservation, download CSV.
 User stories: US 01.06.01, 01.06.02, 01.07.01, 01.07.02
 
-<img alt="F4 Reservation Management" src="PASTE_LINK" />
+<a href="https://github.com/user-attachments/assets/7328fc19-2860-4f8e-a809-cbc025b87282"><img alt="F4 Reservation Management" src="https://github.com/user-attachments/assets/7328fc19-2860-4f8e-a809-cbc025b87282" /></a>
 
 ### F5 Profile and Accessibility
 Profile → Edit details → Save. Profile → Accessibility settings → Preview → Save.
 Also: turn off notifications, delete profile.
 User stories: US 01.07.03, 01.08.01, 01.09.01, 01.10.01, 01.11.01, WOW Accessibility Mode
 
-<img alt="F5 Profile and Accessibility" src="PASTE_LINK" />
+<a href="https://github.com/user-attachments/assets/dbc8b70e-7c46-4c09-8e9a-c9b2b75f5bbc"><img alt="F5 Profile and Accessibility" src="https://github.com/user-attachments/assets/dbc8b70e-7c46-4c09-8e9a-c9b2b75f5bbc" /></a>
 
 ### F6 Owner Creates Campsite
 Owner Dashboard → Add Campsite → Enter Details → Save → View Campsite → Generate QR.
 Alternative: required field missing.
 User stories: US 02.01.01, 02.01.02, 02.01.04, 02.02.01, 02.03.01
 
-<img alt="F6 Owner Creates Campsite" src="PASTE_LINK" />
+<a href="https://github.com/user-attachments/assets/1f1bec9e-b1cb-4834-bfb0-4632ad7e162a"><img alt="F6 Owner Creates Campsite" src="https://github.com/user-attachments/assets/1f1bec9e-b1cb-4834-bfb0-4632ad7e162a" /></a>
 
 ### F7 Owner Creates Lottery
 Owner Dashboard → Create Lottery → Select Campsites → Set Periods → Set Winner Count → Publish → Waiting List → Automatic Draw → Winners List.
 Alternative: fewer entrants than winners.
 User stories: US 02.04.01 to 02.04.07, 02.05.01, 02.09.01
 
-<img alt="F7 Owner Creates Lottery" src="PASTE_LINK" />
+<a href="https://github.com/user-attachments/assets/73f953e4-d58b-43c1-921d-78be543df251"><img alt="F7 Owner Creates Lottery" src="https://github.com/user-attachments/assets/73f953e4-d58b-43c1-921d-78be543df251" /></a>
 
 ### F8 Owner Manages Reservations
 Owner Reservations → View Booking → Reject → Confirm. Also Send Notice and Message Entrant.
 User stories: US 02.06.01, 02.07.01, 02.08.01, 02.10.01, 02.10.02, 02.12.01
 
-<img alt="F8 Owner Manages Reservations" src="PASTE_LINK" />
+<a href="https://github.com/user-attachments/assets/37dd54f2-ed95-4a69-8279-7ff83ed6e549"><img alt="F8 Owner Manages Reservations" src="https://github.com/user-attachments/assets/37dd54f2-ed95-4a69-8279-7ff83ed6e549" /></a>
 
 ### F9 Admin Moderation
 Browse Campsites → Select → Remove → Confirm. Also browse and remove profiles, view logs, switch roles.
 User stories: US 03.01.01, 03.02.01, 03.03.01, 03.04.01, 03.05.01, 03.06.01, 03.07.01, 03.08.01, 03.11.01, 03.12.01
 
-<img alt="F9 Admin Moderation" src="PASTE_LINK" />
+<a href="https://github.com/user-attachments/assets/5a0c6adc-0946-4096-979d-4b26a902b827"><img alt="F9 Admin Moderation" src="https://github.com/user-attachments/assets/5a0c6adc-0946-4096-979d-4b26a902b827" /></a>
 
 ---
 
