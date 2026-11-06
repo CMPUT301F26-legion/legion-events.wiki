@@ -1,6 +1,6 @@
 # CRC Cards
 
-CRC cards for the CMPUT 301 project. Each card matches a class in the code, except Reservation, BookedNight, AppNotification, OwnerMessage, and Rating, which are planned for later parts.
+CRC cards for the CMPUT 301 project. Each card matches a class in the code, except Reservation, BookedNight, OwnerMessage, and Rating, which are planned for later parts.
 
 ---
 
@@ -50,7 +50,9 @@ CRC cards for the CMPUT 301 project. Each card matches a class in the code, exce
 | 1. Keep the owner, up to 8 campsite IDs, registration start/end, booking start/end, winner count, and waitlist limit. | Campsite |
 | 2. Keep the entrant count and whether joining is open. | WaitlistEntrant |
 | 3. Remember whether winners were drawn so the draw happens only once. | BookingOffer |
+|  | OwnerNotice |
 |  | LotteryRepository |
+|  | WaitlistRepository |
 |  | LotteryWorker |
 
 ---
@@ -59,8 +61,9 @@ CRC cards for the CMPUT 301 project. Each card matches a class in the code, exce
 
 | Responsibilities | Collaborators |
 |---|---|
-| 1. Keep one entrant's user ID and the time they joined a lottery waitlist. | UserProfile |
-| 2. Keep joined, left, won, or lost status. | Lottery |
+| 1. Keep one entrant's user ID, lottery ID, and the time they joined. | UserProfile |
+| 2. Keep joined, withdrawn, won, or lost status. | Lottery |
+| 3. Allow joining again after withdrawing, but never two active entries in one lottery. | WaitlistRepository |
 |  | LotteryRepository |
 |  | LotteryWorker |
 
@@ -75,6 +78,27 @@ CRC cards for the CMPUT 301 project. Each card matches a class in the code, exce
 | 3. Keep the response deadline. | OfferRepository |
 | 4. Allow choosing only an offered campsite and free dates. | LotteryWorker |
 |  | Reservation |
+
+---
+
+## LotteryNotification
+
+| Responsibilities | Collaborators |
+|---|---|
+| 1. Keep one entrant's lottery result, won or lost, and when it was saved. | NotificationRepository |
+| 2. Link a win to its booking offer. | BookingOffer |
+|  | InboxController |
+|  | NotificationDelivery |
+
+---
+
+## OwnerNotice
+
+| Responsibilities | Collaborators |
+|---|---|
+| 1. Store the owner, lottery, and text of a one-way notice. | UserProfile |
+| 2. Keep which entrants were on the waitlist when it was sent. | Lottery |
+| 3. Record when it was sent. | OwnerNoticeRepository |
 
 ---
 
@@ -96,17 +120,6 @@ CRC cards for the CMPUT 301 project. Each card matches a class in the code, exce
 | 1. Represent one campsite night with a unique ID, like `campsite123_2027-05-15`. | Campsite |
 | 2. Make sure two confirmed bookings cannot take the same night. | Reservation |
 | 3. Free the night when the booking is cancelled or rejected. |  |
-
----
-
-## AppNotification
-
-| Responsibilities | Collaborators |
-|---|---|
-| 1. Store sender, recipient, type, message, and time. | UserProfile |
-| 2. Remember whether it should be pushed and if it was sent. | Reservation |
-| 3. Keep records for owners and admins when allowed. | NotificationOutbox |
-| 4. Send notifications from an owner to entrants who joined that owner's campsite lottery waitlist. |  |
 
 ---
 
@@ -232,6 +245,38 @@ CRC cards for the CMPUT 301 project. Each card matches a class in the code, exce
 
 ---
 
+## WaitlistRepository
+
+| Responsibilities | Collaborators |
+|---|---|
+| 1. List a campsite's lotteries with the entrant's status in each. | CampsiteLotteryController |
+| 2. List every lottery the entrant joined, left, won, or lost. | MyLotteriesController |
+| 3. Join a waitlist once, together with the lottery's entrant count. | Lottery |
+| 4. Leave a waitlist while registration is open. | WaitlistEntrant |
+| 5. Implemented by FirebaseWaitlistRepository. |  |
+
+---
+
+## OwnerNoticeRepository
+
+| Responsibilities | Collaborators |
+|---|---|
+| 1. Send a notice to everyone currently on a lottery's waitlist. | OwnerNoticesController |
+| 2. List the notices an owner has sent. | InboxController |
+| 3. Deliver received notices to an entrant unless they turned notifications off. | OwnerNotice |
+| 4. Implemented by FirebaseOwnerNoticeRepository. | LotteryRepository |
+
+---
+
+## NotificationRepository
+
+| Responsibilities | Collaborators |
+|---|---|
+| 1. Watch the signed-in entrant's lottery results, newest first. | InboxController |
+| 2. Implemented by FirebaseNotificationRepository. | LotteryNotification |
+
+---
+
 ## ProfileController
 
 | Responsibilities | Collaborators |
@@ -274,6 +319,47 @@ CRC cards for the CMPUT 301 project. Each card matches a class in the code, exce
 
 ---
 
+## CampsiteLotteryController
+
+| Responsibilities | Collaborators |
+|---|---|
+| 1. Load the campsite's lotteries whose registration is open. | WaitlistRepository |
+| 2. Join one waitlist at a time and confirm the join. | Lottery |
+| 3. Report a full waitlist, closed registration, or a second join. | CampsiteLotterySection |
+
+---
+
+## MyLotteriesController
+
+| Responsibilities | Collaborators |
+|---|---|
+| 1. Load the entrant's lottery entries for S06. | WaitlistRepository |
+| 2. Offer Leave only while on the waitlist and registration is open. | LotteriesScreen |
+| 3. Confirm before leaving, then reload the list. |  |
+
+---
+
+## OwnerNoticesController
+
+| Responsibilities | Collaborators |
+|---|---|
+| 1. Load the owner's lotteries and sent notices for S18. | OwnerNoticeRepository |
+| 2. Check the chosen lottery and notice text before sending. | LotteryRepository |
+| 3. Send the notice and show how many entrants received it. | OwnerCampsiteRepository |
+|  | OwnerNoticesScreen |
+
+---
+
+## InboxController
+
+| Responsibilities | Collaborators |
+|---|---|
+| 1. Watch the entrant's lottery results and owner notices together. | NotificationRepository |
+| 2. Keep showing results if notices fail to load. | OwnerNoticeRepository |
+| 3. Reconnect when the entrant taps Retry. | InboxScreen |
+
+---
+
 ## LotteryWorker
 
 | Responsibilities | Collaborators |
@@ -291,4 +377,25 @@ CRC cards for the CMPUT 301 project. Each card matches a class in the code, exce
 |---|---|
 | 1. Queue one win or loss notification for each entrant when a draw is saved. | LotteryWorker |
 | 2. Link a winner's notification to their booking offer. | UserProfile |
-| 3. Leave delivery to the notification service by saving it as pending. | AppNotification |
+| 3. Leave delivery to NotificationDelivery by saving it as pending. | NotificationDelivery |
+
+---
+
+## NotificationDelivery
+
+| Responsibilities | Collaborators |
+|---|---|
+| 1. Publish each pending lottery result to the entrant's inbox once. | NotificationOutbox |
+| 2. Send a push only when the entrant allows notifications and has a device token. | LotteryNotification |
+| 3. Retry failed pushes without repeating inbox items. | UserProfile |
+|  | LotteryMessagingService |
+
+---
+
+## LotteryMessagingService
+
+| Responsibilities | Collaborators |
+|---|---|
+| 1. Save the device's push token for the signed-in user. | NotificationDelivery |
+| 2. Show a lottery result push and open the inbox when it is tapped. | UserProfile |
+|  | InboxScreen |

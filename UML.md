@@ -1,6 +1,6 @@
 # UML Class Diagrams
 
-Seven class diagrams cover every class in the app as of the half-way checkpoint: one model overview, then one diagram per slice of the work split. The Graphviz source for each image is stored next to it in the wiki repo (`images/uml/*.dot`).
+Eight class diagrams cover every class in the app as of the half-way checkpoint: one model overview, then one diagram per slice of the work split. The Graphviz source for each image is stored next to it in the wiki repo (`images/uml/*.dot`).
 
 **Notation**
 - Hollow triangle: extends (the Firebase classes implement the repository interfaces).
@@ -50,8 +50,12 @@ Covers US 01.04.03: viewing booking offers and declining one (Person 6).
 
 ## Lottery draw worker
 
-Covers US 02.05.01, 01.03.01, and 01.03.02 (Person 6). The worker is a separate Kotlin program in `lottery-worker/` that a GitHub Actions workflow runs on a schedule. It draws winners, creates their booking offers, and queues notifications.
+Covers US 02.05.01, 01.03.01, and 01.03.02 (Person 6). The worker is a separate Kotlin program in `lottery-worker/` that a GitHub Actions workflow runs on a schedule. It draws winners, creates their booking offers, and queues notifications. A second command, `deliver-notifications`, publishes queued results to each entrant's inbox and sends a push when allowed.
 
 ![Lottery draw worker UML class diagram](images/uml/lottery_worker.png)
 
-Waitlist and notification classes (Person 5) will be added when that work is merged.
+## Waitlist and notifications
+
+Covers US 01.01.06, 01.02.01, 01.02.02, 02.10.01, and 02.10.02 (Person 5), plus the lottery result inbox from Person 6. Entrants join an open lottery from campsite details and leave it from My lotteries. Owners send a notice to a lottery's waitlist from the Notices tab and see every notice they sent. Lottery results and owner notices both appear in the entrant's inbox.
+
+![Waitlist and notifications UML class diagram](images/uml/waitlist_notifications.png)
