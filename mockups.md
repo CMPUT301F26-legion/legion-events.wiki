@@ -13,19 +13,19 @@ S01 Welcome, S02/S03 Explore (search and results), S04 Campsite details, S06 My 
 S11 is also how users reach the owner and admin screens: "Manage my campsites" opens the owner dashboard (S12) for every user, since owning a campsite is not a separate role, and "Admin dashboard" opens S19 for admins only.
 S04 has a lottery box with the registration dates, number of winners, and waitlist spaces left; "Join lottery" joins the waiting list once. S06 lists every lottery entry (on the waiting list, left, selected, or not selected) and offers "Leave waiting list" only while registration is open. S07 also shows notices that owners send to a waiting list you joined.
 
-<a href="https://github.com/user-attachments/assets/ef5d696c-09d7-4988-801c-a4e23621b285"><img alt="Entrant screens S01 to S11" src="https://github.com/user-attachments/assets/ef5d696c-09d7-4988-801c-a4e23621b285" /></a>
+![Entrant screens S01 to S11](images/mockups/mockups-entrant-S01-S11.png)
 
 ### Extra Entrant Screens and Accessibility (WOW feature)
 S02b Search filters, S04b Campsite location map, S05 QR code scanner, S06b Joined waiting list, S08b Review and accept rules, S11b Accessibility settings, S11c Accessibility applied.
 S06b shows "You joined the waiting list. Good luck in the draw!" and a "View my lotteries" link; leaving is done on S06.
 
-<a href="https://github.com/user-attachments/assets/ebe34de7-0a7e-4c1a-a8c7-73ae48842c8e"><img alt="Extra entrant screens and accessibility" src="https://github.com/user-attachments/assets/ebe34de7-0a7e-4c1a-a8c7-73ae48842c8e" /></a>
+![Extra entrant screens and accessibility](images/mockups/mockups-extra-entrant.png)
 
 ### Campsite Owner Screens (S12 to S18)
 S12 Owner dashboard, S13 Add or edit campsite, S14 Campsite details and QR code, S15 Create or edit lottery, S16 Lottery management, S17 Owner reservations, S18 Owner notifications.
 S18 sends a notice (up to 1000 characters) to everyone on one of the owner's lottery waiting lists, and its Sent history lists every notice with its lottery, date, and recipient count. The Message tab is for a later part (US 02.12.01).
 
-<a href="https://github.com/user-attachments/assets/14e37484-03af-438d-9f13-492ad3ff8429"><img alt="Owner screens S12 to S18" src="https://github.com/user-attachments/assets/14e37484-03af-438d-9f13-492ad3ff8429" /></a>
+![Owner screens S12 to S18](images/mockups/mockups-owner-S12-S18.png)
 
 ### Admin Screens (S19 to S20)
 S19 Browse and remove campsites, profiles and images. S20 Notification and message logs.
@@ -37,7 +37,7 @@ All confirmation dialogs, error states and alternate outcomes (19 states).
 #13 Profile deletion says only "Your profile will be removed. This cannot be undone." Removing the user's waiting list entries and reservations is planned once those features exist.
 #2 Leaving asks "Leave waiting list?" with Stay and Leave buttons.
 
-<a href="https://github.com/user-attachments/assets/39629cd6-ed2a-4b40-9a4c-c5b590261832"><img alt="S21 dialogs and states" src="https://github.com/user-attachments/assets/39629cd6-ed2a-4b40-9a4c-c5b590261832" /></a>
+![S21 dialogs and states](images/mockups/mockups-S21-dialogs.png)
 
 ---
 
