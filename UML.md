@@ -9,7 +9,7 @@ Eight class diagrams cover every class in the app as of the half-way checkpoint:
 - Hollow diamond: aggregation.
 - Numbers at each end are multiplicities.
 - Each class has three compartments: name, then attributes and constructor parameters, then methods. `+` is public and `-` is private.
-- `~` is internal (module) visibility. Nothing in the app is `protected`.
+- `~` is internal (module) visibility. `#` is protected (only MainActivity's lifecycle methods).
 - Grey boxes are interfaces, green boxes are model classes, blue boxes are controllers, and orange boxes are views.
 
 ## Model overview
