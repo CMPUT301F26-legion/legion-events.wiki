@@ -47,6 +47,4 @@ digraph G {
   Views -> LotteryEditState [arrowhead=vee label="renders" taillabel="0..*" headlabel="1"];
   Views -> OwnerLotteriesState [arrowhead=vee label="renders" taillabel="0..*" headlabel="1"];
   Views -> LotteryManagementState [arrowhead=vee label="renders" taillabel="0..*" headlabel="1"];
-  note [shape=note fontsize=9 style=filled fillcolor="#fffbe6" label="Controllers load campsite names through\nOwnerCampsiteRepository.getMyCampsites()\n(passed in as loadCampsites).\nThe Winners tab is a placeholder until the draw (Person 6)."];
-  note -> Views [arrowhead=none style=dotted];
 }

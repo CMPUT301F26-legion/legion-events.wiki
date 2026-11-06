@@ -18,6 +18,4 @@ digraph G {
   OfferRepository -> BookingOffer [arrowhead=vee label="returns / declines" taillabel="0..*" headlabel="0..*"];
   BookingOffer -> Lottery [arrowhead=none label="from (lotteryId)" taillabel="0..*" headlabel="1"];
   BookingOffer -> UserProfile [arrowhead=none label="offered to (userId)" taillabel="0..*" headlabel="1"];
-  note [shape=note fontsize=9 style=filled fillcolor="#fffbe6" label="Declining runs in a Firestore transaction (US 01.04.03).\nNo controller or screen uses OfferRepository yet;\nits screens are still placeholders."];
-  note -> FirebaseOfferRepository [arrowhead=none style=dotted];
 }

@@ -66,7 +66,6 @@ digraph ProfileIdentity {
     <TR><TD ALIGN="LEFT" BALIGN="LEFT" SIDES="T" BORDER="1"> </TD></TR>
     <TR><TD ALIGN="LEFT" BALIGN="LEFT" SIDES="T" BORDER="1">+ OnboardingScreen(state, onRetry)<BR/>+ WelcomeScreen(onStart, onPolicy)  (S01)<BR/>+ ProfileScreen(state, on… callbacks)  (S11)<BR/>+ PolicyScreen(onBack)<BR/>+ PlaceholderScreen(title, onBack)</TD></TR></TABLE>>];
 
-  note [shape=note fontsize=9 style=filled fillcolor="#fffbe6" label="Views only render state and forward taps;\nthey never call Firestore.\nDeleting a profile does not yet remove\nwaitlist entries (needs WaitlistEntry)."];
 
   // Notation: extends (hollow triangle), one-way navigability (open arrow),
   // aggregation (hollow diamond on the owner), composition (filled diamond on the owner).
@@ -94,5 +93,4 @@ digraph ProfileIdentity {
   // Aggregation: navigation shows the screens, which exist on their own.
   AppNavigation -> Views [dir=back arrowtail=odiamond label="shows" taillabel="1" headlabel="1..*"];
 
-  note -> Views [arrowhead=none style=dotted];
 }

@@ -52,6 +52,4 @@ digraph G {
   Views -> QrCodeImage [arrowhead=vee label="calls" taillabel="0..*" headlabel="1"];
   Views -> PhotoEncoder [arrowhead=vee label="calls" taillabel="0..*" headlabel="1"];
   Views -> DeviceLocation [arrowhead=vee label="calls" taillabel="0..*" headlabel="1"];
-  note [shape=note fontsize=9 style=filled fillcolor="#fffbe6" label="Any user can own campsites; owner screens are\nreached from S11 \"Manage my campsites\".\nLotteryBadge is shared with the lottery diagram.\n~ = internal (module) visibility."];
-  note -> Views [arrowhead=none style=dotted];
 }

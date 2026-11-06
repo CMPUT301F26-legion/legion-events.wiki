@@ -41,6 +41,4 @@ digraph G {
   Views -> CampsiteListState [arrowhead=vee label="renders" taillabel="0..*" headlabel="1"];
   Views -> CampsiteDetailsState [arrowhead=vee label="renders" taillabel="0..*" headlabel="1"];
   Views -> PhotoDecoder [arrowhead=vee label="calls" taillabel="0..*" headlabel="1"];
-  note [shape=note fontsize=9 style=filled fillcolor="#fffbe6" label="FirebaseRepository also implements UserRepository\n(see the profile diagram).\nQR scanning (US 01.12.01) is a placeholder button."];
-  note -> FirebaseRepository [arrowhead=none style=dotted];
 }

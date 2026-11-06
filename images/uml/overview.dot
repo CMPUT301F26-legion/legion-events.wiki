@@ -26,6 +26,4 @@ digraph G {
   Campsite -> Photo [arrowhead=none label="cover" taillabel="1" headlabel="0..1"];
   UserProfile -> Photo [arrowhead=none label="avatar" taillabel="1" headlabel="0..1"];
   CampsiteQr -> Campsite [arrowhead=vee label="encodes id of" taillabel="0..*" headlabel="1"];
-  note [shape=note fontsize=9 style=filled fillcolor="#fffbe6" label="Model layer only. Each slice diagram shows the\nrepositories, controllers, and views around these classes.\nLinks are Firestore document IDs (ownerId, campsiteIds, ...)."];
-  note -> Lottery [arrowhead=none style=dotted];
 }
