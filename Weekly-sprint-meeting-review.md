@@ -10,14 +10,14 @@ First meeting with the group, met with the TA, overview of how the project will 
 
 MEETING OCT 1: 
 
-
+second meeting, we finished the project part 1 together , met with TA, who explain the project part 1 to us
 
 
 
 MEETING OCT 8: 
 
 
-
+Met with TA, we did nothing, so not much to say, TA explained to us about project part 2
 
 
 
