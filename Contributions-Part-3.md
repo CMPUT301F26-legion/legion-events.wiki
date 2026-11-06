@@ -10,7 +10,7 @@ Status reflects pull requests merged into `main` as of November 5.
 
 | Member | Slice | User stories | Merged pull requests |
 |---|---|---|---|
-| SturkaCircutz | Person 1: Profile and identity | US 01.09.01, 01.07.03, 01.08.01, 01.10.01, 01.11.01 | #67, #68, #69, #72, #73, #76 |
+| Jiawen Sun | Person 1: Profile and identity | US 01.09.01, 01.07.03, 01.08.01, 01.10.01, 01.11.01 | #67, #68, #69, #72, #73, #76 |
 | balkirat-chahal | Person 2: Campsite discovery | US 01.01.01, 01.01.03, 01.01.04, 01.01.05, 01.12.01 | #63, #64, #65, #66 |
 | jvnguye1 | Person 3: Owner campsites | US 02.01.01, 02.01.02, 02.01.03, 02.01.04, 02.02.01, 02.03.01 | #74 |
 | Jus1inLi | Person 4: Owner lottery setup | US 02.04.01 to 02.04.07, 02.09.01 | #70, #75, #77 |
@@ -19,7 +19,7 @@ Status reflects pull requests merged into `main` as of November 5.
 
 ## Details
 
-### SturkaCircutz (Person 1)
+### Jiawen Sun (Person 1)
 - **#67:** `ProfileRepository`, `FirebaseProfileRepository`, and `ProfileController` for editing name, email, and phone, the notification opt-out, and profile deletion. Unit tests in `ProfileControllerTest`.
 - **#68:** S01 Welcome, S11 Profile and settings, the app policy screen, and the placeholder screen.
 - **#69:** Navigation skeleton with a route for every mockup screen (S01 to S20) and the entrant bottom bar. S11 links to the owner dashboard (S12) and, for admins, the admin dashboard (S19). Intent tests in `ProfileNavigationTest`.
