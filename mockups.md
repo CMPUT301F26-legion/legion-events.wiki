@@ -90,7 +90,7 @@ Owner Dashboard → Create Lottery → Select Campsites → Set Periods → Set 
 Alternative: fewer entrants than winners.
 User stories: US 02.04.01 to 02.04.07, 02.05.01, 02.09.01
 
-<a href="https://github.com/user-attachments/assets/73f953e4-d58b-43c1-921d-78be543df251"><img alt="F7 Owner Creates Lottery" src="https://github.com/user-attachments/assets/73f953e4-d58b-43c1-921d-78be543df251" /></a>
+<[a href="https://github.com/user-attachments/assets/73f953e4-d58b-43c1-921d-78be543df251"><img alt="F7 Owner Creates Lottery" src="https://github.com/user-attachments/assets/73f953e4-d58b-43c1-921d-78be543df251"](https://github.com/CMPUT301F26-legion/legion-events/blob/cdafd7dd0409756eb432cc2580ecf3afbbd795c3/F7%20Owner%20Creates%20Lottery%20(Part%20B%2C%20Jiawen).png) /></a>
 
 ### F8 Owner Manages Reservations
 Owner Reservations → View Booking → Reject → Confirm. Also Send Notice and Message Entrant.
