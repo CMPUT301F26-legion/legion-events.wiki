@@ -25,7 +25,8 @@ S06b shows "You joined the waiting list. Good luck in the draw!" and a "View my 
 S12 Owner dashboard, S13 Add or edit campsite, S14 Campsite details and QR code, S15 Create or edit lottery, S16 Lottery management, S17 Owner reservations, S18 Owner notifications.
 S18 sends a notice (up to 1000 characters) to everyone on one of the owner's lottery waiting lists, and its Sent history lists every notice with its lottery, date, and recipient count. The Message tab is for a later part (US 02.12.01).
 
-![Owner screens S12 to S18](<Owner screens S12 to S18 (Part B, Jiawen) (1).png />)
+![Owner screens S12 to S18](<img width="5500" height="1800" alt="Owner screens S12 to S18 (Part B, Jiawen) (2)" src="https://github.com/user-attachments/assets/bca17348-a966-4a7a-8823-2ef71d5ad15b"
+ />)
 
 ### Admin Screens (S19 to S20)
 S19 Browse and remove campsites, profiles and images. S20 Notification and message logs.
