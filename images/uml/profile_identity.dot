@@ -43,7 +43,7 @@ digraph ProfileIdentity {
 
   OnboardingState [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4">
     <TR><TD><I>«sealed interface»</I><BR/><B>OnboardingState</B></TD></TR>
-    <TR><TD ALIGN="LEFT" BALIGN="LEFT" SIDES="T" BORDER="1">Loading<BR/>Error(message: String)<BR/>Blocked<BR/>Ready(profile: UserProfile)</TD></TR>
+    <TR><TD ALIGN="LEFT" BALIGN="LEFT" SIDES="T" BORDER="1">+ Loading: OnboardingState<BR/>+ Blocked: OnboardingState<BR/>+ Error.message: String<BR/>+ Ready.profile: UserProfile</TD></TR>
     <TR><TD ALIGN="LEFT" BALIGN="LEFT" SIDES="T" BORDER="1"> </TD></TR></TABLE>>];
 
   ProfileController [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4">
@@ -58,7 +58,7 @@ digraph ProfileIdentity {
 
   AppNavigation [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4">
     <TR><TD BGCOLOR="#e8eef8"><I>«controller» composable</I><BR/><B>AppNavigation</B></TD></TR>
-    <TR><TD ALIGN="LEFT" BALIGN="LEFT" SIDES="T" BORDER="1">controller: OnboardingController<BR/>navController: NavHostController<BR/>profiles: ProfileRepository<BR/>welcome: WelcomePreferences?</TD></TR>
+    <TR><TD ALIGN="LEFT" BALIGN="LEFT" SIDES="T" BORDER="1">- controller: OnboardingController<BR/>- navController: NavHostController<BR/>- profiles: ProfileRepository<BR/>- welcome: WelcomePreferences?</TD></TR>
     <TR><TD ALIGN="LEFT" BALIGN="LEFT" SIDES="T" BORDER="1">+ AppNavigation()</TD></TR></TABLE>>];
 
   Views [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4">
