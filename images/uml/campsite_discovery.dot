@@ -1,5 +1,5 @@
 // UML class diagram: campsite discovery (Person 2)
-// Render with: dot -Tpng campsite_discovery.dot -o campsite_discovery.png
+// Render with: python3 render.py campsite_discovery.dot campsite_discovery.png  (needs Graphviz and Google Chrome)
 digraph G {
   graph [rankdir=BT fontname="Liberation Sans" nodesep=0.5 ranksep=0.7 dpi=110 pad=0.3
          label="Campsite discovery" labelloc=t fontsize=18];
