@@ -1,6 +1,6 @@
 # UML Class Diagrams
 
-Six class diagrams cover every class in the app as of the half-way checkpoint: one model overview, then one diagram per slice of the work split. The Graphviz source for each image is stored next to it in the wiki repo (`images/uml/*.dot`).
+Seven class diagrams cover every class in the app as of the half-way checkpoint: one model overview, then one diagram per slice of the work split. The Graphviz source for each image is stored next to it in the wiki repo (`images/uml/*.dot`).
 
 **Notation**
 - Hollow triangle: extends (the Firebase classes implement the repository interfaces).
@@ -26,7 +26,7 @@ Covers US 01.07.03, 01.08.01, 01.09.01, 01.10.01, and 01.11.01 (Person 1).
 
 ## Campsite discovery
 
-Covers US 01.01.01, 01.01.03, 01.01.04, 01.01.05, and 01.12.01 (Person 2).
+Covers US 01.01.01, 01.01.03, 01.01.04, 01.01.05, and 01.12.01, including QR code scanning (Person 2).
 
 ![Campsite discovery UML class diagram](images/uml/campsite_discovery.png)
 
@@ -44,6 +44,14 @@ Covers US 02.04.01 to 02.04.07 and 02.09.01 (Person 4).
 
 ## Booking offers
 
-Covers US 01.04.03 so far (Person 6). Waitlist and notification classes (Person 5) will be added when that work is merged.
+Covers US 01.04.03: viewing booking offers and declining one (Person 6).
 
 ![Booking offers UML class diagram](images/uml/booking_offers.png)
+
+## Lottery draw worker
+
+Covers US 02.05.01, 01.03.01, and 01.03.02 (Person 6). The worker is a separate Kotlin program in `lottery-worker/` that a GitHub Actions workflow runs on a schedule. It draws winners, creates their booking offers, and queues notifications.
+
+![Lottery draw worker UML class diagram](images/uml/lottery_worker.png)
+
+Waitlist and notification classes (Person 5) will be added when that work is merged.
