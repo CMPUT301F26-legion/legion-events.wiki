@@ -10,6 +10,7 @@ Click any image to open it at full size.
 
 ### Entrant Screens (S01 to S11)
 S01 Welcome, S02/S03 Explore (search and results), S04 Campsite details, S06 My lotteries, S07 Notifications, S08 Choose campsite and dates, S09 Reservation confirmation, S10 My reservations, S10b Reservation details, S10c Rate your stay, S11 Profile and settings.
+S11 is also how users reach the owner and admin screens: "Manage my campsites" opens the owner dashboard (S12) for every user, since owning a campsite is not a separate role, and "Admin dashboard" opens S19 for admins only.
 
 <a href="https://github.com/user-attachments/assets/ef5d696c-09d7-4988-801c-a4e23621b285"><img alt="Entrant screens S01 to S11" src="https://github.com/user-attachments/assets/ef5d696c-09d7-4988-801c-a4e23621b285" /></a>
 
@@ -30,6 +31,7 @@ S19 Browse and remove campsites, profiles and images. S20 Notification and messa
 
 ### Dialogs and States (S21)
 All confirmation dialogs, error states and alternate outcomes (19 states).
+#13 Profile deletion says only "Your profile will be removed. This cannot be undone." Removing the user's waiting list entries and reservations is planned once those features exist.
 
 <a href="https://github.com/user-attachments/assets/39629cd6-ed2a-4b40-9a4c-c5b590261832"><img alt="S21 dialogs and states" src="https://github.com/user-attachments/assets/39629cd6-ed2a-4b40-9a4c-c5b590261832" /></a>
 
@@ -141,7 +143,7 @@ User stories: US 03.01.01, 03.02.01, 03.03.01, 03.04.01, 03.05.01, 03.06.01, 03.
 | US 02.01.03 | Update details about my campsite | S14, S13 | F6 |
 | US 02.01.04 | View details of my campsite | S14 | F6 |
 | US 02.02.01 | System generates a unique QR code linking to the campsite | S14 | F6 |
-| US 02.03.01 | View a list of my campsites | S12 | F6, F7 |
+| US 02.03.01 | View a list of my campsites | S11, S12 | F6, F7 |
 | US 02.04.01 | List my campsite in a lottery for a certain period | S15 | F7 |
 | US 02.04.02 | List multiple campsites in one lottery | S15 | F7 |
 | US 02.04.03 | Set a registration period | S15 | F7 |
@@ -172,5 +174,5 @@ User stories: US 03.01.01, 03.02.01, 03.03.01, 03.04.01, 03.05.01, 03.06.01, 03.
 | US 03.06.01 | Browse uploaded images | S19 Campsites, S19 Campsite Details | F9 |
 | US 03.07.01 | Remove campsite owners that violate policy | S19 Profiles, S21 #14 | F9 |
 | US 03.08.01 | Review logs of all notifications | S20 | F9 |
-| US 03.11.01 | Act as owner or entrant with admin profile | S19 profile menu | F9 |
+| US 03.11.01 | Act as owner or entrant with admin profile | S11, S19 profile menu | F9 |
 | US 03.12.01 | Review logs of owner to entrant messages | S20 | F9 |
