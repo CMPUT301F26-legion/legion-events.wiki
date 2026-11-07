@@ -1,4 +1,4 @@
-![alt](url)# User Interface Mockups
+# User Interface Mockups
 
 CampLot UI mockups and storyboards, made in Figma (Material Design 3, Android).
 Screens are labelled S01 to S21 and storyboards F1 to F9. Each screen and flow lists the user stories it covers.
@@ -25,7 +25,7 @@ S06b shows "You joined the waiting list. Good luck in the draw!" and a "View my 
 S12 Owner dashboard, S13 Add or edit campsite, S14 Campsite details and QR code, S15 Create or edit lottery, S16 Lottery management, S17 Owner reservations, S18 Owner notifications.
 S18 sends a notice (up to 1000 characters) to everyone on one of the owner's lottery waiting lists, and its Sent history lists every notice with its lottery, date, and recipient count. The Message tab is for a later part (US 02.12.01).
 
-![Owner screens S12 to S18](<![Owner screens S12 to S18, Part B](https://github.com/CMPUT301F26-legion/legion-events/blob/main/Owner%20screens%20S12%20to%20S18%20%28Part%20B%2C%20Jiawen%29%20%281%29.png?raw=true) />)
+[![Owner screens S12 to S18](images/mockups/mockups-owner-S12-S18.png)](images/mockups/mockups-owner-S12-S18.png)
 
 ### Admin Screens (S19 to S20)
 S19 Browse and remove campsites, profiles and images. S20 Notification and message logs.
@@ -90,7 +90,7 @@ Owner Dashboard → Create Lottery → Select Campsites → Set Periods → Set 
 Alternative: fewer entrants than winners.
 User stories: US 02.04.01 to 02.04.07, 02.05.01, 02.09.01
 
-<a href="https://github.com/user-attachments/assets/73f953e4-d58b-43c1-921d-78be543df251"><img alt="F7 Owner Creates Lottery" src="https://github.com/user-attachments/assets/73f953e4-d58b-43c1-921d-78be543df251" /></a>
+[![F7 Owner Creates Lottery](images/mockups/storyboard-F7.png)](images/mockups/storyboard-F7.png)
 
 ### F8 Owner Manages Reservations
 Owner Reservations → View Booking → Reject → Confirm. Also Send Notice and Message Entrant.
