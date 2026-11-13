@@ -1,6 +1,6 @@
 # UML Class Diagrams
 
-Eight class diagrams cover every class in the app as of the half-way checkpoint: one model overview, then one diagram per slice of the work split. The Graphviz source for each image is stored next to it in the wiki repo (`images/uml/*.dot`).
+Nine class diagrams cover every class in the app as of the half-way checkpoint: one model overview, then one diagram per slice of the work split. The Graphviz source for each image is stored next to it in the wiki repo (`images/uml/*.dot`).
 
 **Notation**
 - Hollow triangle: extends (the Firebase classes implement the repository interfaces).
@@ -59,3 +59,9 @@ Covers US 02.05.01, 01.03.01, and 01.03.02 (Person 6). The worker is a separate 
 Covers US 01.01.06, 01.02.01, 01.02.02, 02.10.01, and 02.10.02 (Person 5), plus the lottery result inbox from Person 6. Entrants join an open lottery from campsite details and leave it from My lotteries. Owners send a notice to a lottery's waitlist from the Notices tab and see every notice they sent. Lottery results and owner notices both appear in the entrant's inbox.
 
 ![Waitlist and notifications UML class diagram](images/uml/waitlist_notifications.png)
+
+## Admin moderation
+
+Covers US 03.04.01, 03.01.01, 03.05.01, 03.02.01, and 03.07.01 (Person 1). The S19 Campsites tab lists every campsite, including removed ones, with search; its details screen removes a listing. The Profiles tab lists every profile with its role and removes a profile, or an owner together with all of their campsites. Removing sets `active` to false on a campsite or `disabled` to true on a profile, because the security rules never allow deleting either.
+
+![Admin moderation UML class diagram](images/uml/admin_moderation.png)

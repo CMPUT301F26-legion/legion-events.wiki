@@ -277,6 +277,19 @@ CRC cards for the CMPUT 301 project. Each card matches a class in the code, exce
 
 ---
 
+## AdminRepository
+
+| Responsibilities | Collaborators |
+|---|---|
+| 1. List every campsite, active or removed, and every profile for an admin. | Campsite |
+| 2. Remove a campsite by setting it inactive so search hides it. | UserProfile |
+| 3. Remove a profile by disabling the account. | FirebaseAdminRepository |
+| 4. Remove an owner and all of their campsites in one write. | AdminCampsitesController |
+|  | AdminCampsiteController |
+|  | AdminProfilesController |
+
+---
+
 ## ProfileController
 
 | Responsibilities | Collaborators |
@@ -357,6 +370,37 @@ CRC cards for the CMPUT 301 project. Each card matches a class in the code, exce
 | 1. Watch the entrant's lottery results and owner notices together. | NotificationRepository |
 | 2. Keep showing results if notices fail to load. | OwnerNoticeRepository |
 | 3. Reconnect when the entrant taps Retry. | InboxScreen |
+
+---
+
+## AdminCampsitesController
+
+| Responsibilities | Collaborators |
+|---|---|
+| 1. Load every campsite with its owner's name for the S19 Campsites tab. | AdminRepository |
+| 2. Filter the list by name, location, or owner as the admin types. | Campsite |
+| 3. Show removed listings after active ones. | AdminCampsitesScreen |
+
+---
+
+## AdminCampsiteController
+
+| Responsibilities | Collaborators |
+|---|---|
+| 1. Load one campsite, its owner's name, and its cover photo for an admin. | AdminRepository |
+| 2. Confirm, then remove the listing and show it as removed. | CampsiteDetailsRepository |
+| 3. Report a failed load or removal with Retry. | AdminCampsiteScreen |
+
+---
+
+## AdminProfilesController
+
+| Responsibilities | Collaborators |
+|---|---|
+| 1. Load every profile and label it Admin, Owner, or Entrant. | AdminRepository |
+| 2. Filter profiles by name, email, or phone. | UserProfile |
+| 3. Confirm, then remove a profile, or an owner with all their campsites. | Campsite |
+| 4. Never remove an admin or an already removed profile. | AdminProfilesScreen |
 
 ---
 
