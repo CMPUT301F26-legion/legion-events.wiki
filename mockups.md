@@ -29,8 +29,13 @@ S18 sends a notice (up to 1000 characters) to everyone on one of the owner's lot
 
 ### Admin Screens (S19 to S20)
 S19 Browse and remove campsites, profiles and images. S20 Notification and message logs.
+Admins open S19 from "Admin dashboard" on S11 and can still use the entrant and owner screens. The admin bottom bar has Campsites, Profiles, and Logs tabs.
+- **Campsites (US 03.04.01):** every listing, including removed ones, with search by name, location, or owner.
+- **Campsite details (US 03.01.01):** "Remove listing" asks for confirmation, then hides the campsite from search. The owner cannot list it again.
+- **Profiles (US 03.05.01, 03.02.01, 03.07.01):** every user labelled Admin, Owner, or Entrant, with search. "Remove profile" disables the account. "Remove owner" disables the account and removes all of the owner's campsites. Admin accounts cannot be removed.
+- Still planned: "Remove image" and "Remove picture" (US 03.03.01, 03.06.01) and the S20 logs (US 03.08.01, 03.12.01).
 
-<a href="https://github.com/user-attachments/assets/04eb4671-43a4-4d4f-a6e3-7afac917e15b"><img alt="Admin screens S19 to S20" src="https://github.com/user-attachments/assets/04eb4671-43a4-4d4f-a6e3-7afac917e15b" /></a>
+[![Admin screens S19 to S20](images/mockups/mockups-admin-S19-S20.png)](images/mockups/mockups-admin-S19-S20.png)
 
 ### Dialogs and States (S21)
 All confirmation dialogs, error states and alternate outcomes (19 states).
