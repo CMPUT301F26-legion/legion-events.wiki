@@ -48,6 +48,16 @@ All confirmation dialogs, error states and alternate outcomes (19 states).
 
 ---
 
+## Final App Screens (November 30)
+
+The Figma mockups above were drawn before Part 4 was finished. These screenshots of the final app show the screens that changed in Part 4: shared lotteries on S15, "End registration now" on S16, the Message button on S17, the S19 Images tab, the S20 logs with Notifications and Messages tabs, Message owner and Open in Maps on S04, the profile picture and Accessibility settings link on S11, and the Messages and Chat screens. The screenshots use test data. S10c also has an optional written review box (US 01.13.02), and S19 has a Ratings tab with "Remove rating" and "Remove review" (US 03.09.01, 03.10.01), described in Admin Screens above.
+
+[![Final owner screens](images/mockups/final-owner.png)](images/mockups/final-owner.png)
+
+[![Final admin screens](images/mockups/final-admin.png)](images/mockups/final-admin.png)
+
+[![Final entrant screens](images/mockups/final-entrant.png)](images/mockups/final-entrant.png)
+
 ## Storyboard Use Case Flows
 
 ### F1 Campsite Discovery
