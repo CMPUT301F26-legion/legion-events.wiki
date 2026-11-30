@@ -120,9 +120,22 @@ We discussed about our current progress, decided to Update CRC cards and user in
 
 
 
+MEETING NOV 12:
+
+No meeting (reading week holiday).
+
+
+
 MEETING NOV 19:
 
 Part 3 demo with the TA.
 TA feedback from the demo: an owner could not edit a lottery once registration opened, and the lottery draw never produced winners.
 TA said the Part 4 demo will be short, and each of us will be asked conceptual questions, such as how the controllers work, how a part is designed, and our plans going forward.
 Follow-up: lottery editing fixed in #109, the draw fixed in #107, and the intent tests listed on the Tests wiki page.
+
+
+
+MEETING NOV 26:
+
+TA asked about our progress and asked each of us individually what we did.
+TA gave an overview of what the final project demo will look like.
