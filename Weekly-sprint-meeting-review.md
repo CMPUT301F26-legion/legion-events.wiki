@@ -57,7 +57,14 @@ Everyone, for their own part: KDoc and a header comment on every new file, unit 
 - **Review:** Sprint review for the week of November 23 on the Part 3 TA feedback page.
 
 ### Sprint 7: November 26 to November 30 (final checkpoint)
-- **Planned:** finish Parts A and D and the six new stories from the updated project description (US 01.08.02, 01.13.02, 01.14.01, 02.04.08, 03.09.01, 03.10.01); test everything and update the wiki.
+- **Planned:** finish Parts A and D and the six new stories from the updated project description (US 01.08.02, 01.13.02, 01.14.01, 02.04.08, 03.09.01, 03.10.01); test everything and update the wiki. Owners:
+  - bgodlonton: Part A booking flow (US 01.04.01, 01.04.02, 02.11.01, 01.05.01).
+  - ShiHeng-Qi: Part D owner messaging, filters, and WOW (US 02.12.01, 01.01.02, WOW-01).
+  - balkirat-chahal: profile image, reviews, and messaging the owner (US 01.08.02, 01.13.02, 01.14.01).
+  - Jiawen Sun (SturkaCircutz): shared lotteries (US 02.04.08); backlog cleanup, overview UML, and the TA feedback page.
+  - Jus1inLi: admins remove ratings and reviews (US 03.09.01, 03.10.01); as integration lead, run the full unit and intent test suites.
+  - jvnguye1: owner reservations UML and the S17 mockup check.
+  - Everyone: UML, mockups, and header comments for their own part; rehearse the final demo.
 - **Done (merged):**
   - Part A booking flow: #120 booking offers backend, #122 booking flow screens S08 and S08b, #123 review fixes (US 01.04.01, 01.04.02, 02.11.01, 01.05.01).
   - Part B: #113 private chat and profile pictures (US 01.14.01, 01.08.02), #128 reviews (US 01.13.02).
