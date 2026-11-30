@@ -41,7 +41,7 @@ Admins open S19 from "Admin dashboard" on S11 and can still use the entrant and 
 
 ### Dialogs and States (S21)
 All confirmation dialogs, error states and alternate outcomes (19 states).
-#13 Profile deletion says only "Your profile will be removed. This cannot be undone." Removing the user's waiting list entries and reservations is planned once those features exist.
+#13 Profile deletion says only "Your profile will be removed. This cannot be undone." Deleting also releases the user's waiting list entries, lottery wins, and upcoming stays (#145).
 #2 Leaving asks "Leave waiting list?" with Stay and Leave buttons.
 
 ![S21 dialogs and states](images/mockups/mockups-S21-dialogs.png)
@@ -84,14 +84,14 @@ User stories: US 02.05.01, 01.03.01, 01.03.02, 01.04.01, 01.04.02, 01.04.03, 02.
 ### F4 Reservation Management
 My Reservations → Reservation Details → Cancel → Confirmation.
 Alternatives: keep reservation, download CSV.
-User stories: US 01.06.01, 01.06.02, 01.07.01, 01.07.02
+User stories: US 01.06.01, 01.06.02, 01.07.01, 01.07.02, 01.13.01, 01.13.02, 01.14.01 (rate and review a past stay on S10c; message the owner from S04)
 
 <a href="https://github.com/user-attachments/assets/7328fc19-2860-4f8e-a809-cbc025b87282"><img alt="F4 Reservation Management" src="https://github.com/user-attachments/assets/7328fc19-2860-4f8e-a809-cbc025b87282" /></a>
 
 ### F5 Profile and Accessibility
 Profile → Edit details → Save. Profile → Accessibility settings → Preview → Save.
 Also: turn off notifications, delete profile.
-User stories: US 01.07.03, 01.08.01, 01.09.01, 01.10.01, 01.11.01, WOW Accessibility Mode
+User stories: US 01.07.03, 01.08.01, 01.08.02, 01.09.01, 01.10.01, 01.11.01, WOW Accessibility Mode
 
 <a href="https://github.com/user-attachments/assets/dbc8b70e-7c46-4c09-8e9a-c9b2b75f5bbc"><img alt="F5 Profile and Accessibility" src="https://github.com/user-attachments/assets/dbc8b70e-7c46-4c09-8e9a-c9b2b75f5bbc" /></a>
 
@@ -105,19 +105,19 @@ User stories: US 02.01.01, 02.01.02, 02.01.04, 02.02.01, 02.03.01
 ### F7 Owner Creates Lottery
 Owner Dashboard → Create Lottery → Select Campsites → Set Periods → Set Winner Count → Publish → Waiting List → Automatic Draw → Winners List.
 Alternative: fewer entrants than winners.
-User stories: US 02.04.01 to 02.04.07, 02.05.01, 02.09.01
+User stories: US 02.04.01 to 02.04.08, 02.05.01, 02.09.01 (S15 can invite other owners' campsites into a shared lottery)
 
 [![F7 Owner Creates Lottery](images/mockups/storyboard-F7.png)](images/mockups/storyboard-F7.png)
 
 ### F8 Owner Manages Reservations
-Owner Reservations → View Booking → Reject → Confirm. Also Send Notice and Message Entrant.
+Owner Reservations → View Booking → Reject → Confirm. Also Send Notice (S18), and Message on an active booking in S17 to chat with its entrant.
 User stories: US 02.06.01, 02.07.01, 02.08.01, 02.10.01, 02.10.02, 02.12.01
 
 <a href="https://github.com/user-attachments/assets/37dd54f2-ed95-4a69-8279-7ff83ed6e549"><img alt="F8 Owner Manages Reservations" src="https://github.com/user-attachments/assets/37dd54f2-ed95-4a69-8279-7ff83ed6e549" /></a>
 
 ### F9 Admin Moderation
 Browse Campsites → Select → Remove → Confirm. Also browse and remove profiles, view logs, switch roles.
-User stories: US 03.01.01, 03.02.01, 03.03.01, 03.04.01, 03.05.01, 03.06.01, 03.07.01, 03.08.01, 03.11.01, 03.12.01
+User stories: US 03.01.01, 03.02.01, 03.03.01, 03.04.01, 03.05.01, 03.06.01, 03.07.01, 03.08.01, 03.09.01, 03.10.01, 03.11.01, 03.12.01
 
 <a href="https://github.com/user-attachments/assets/5a0c6adc-0946-4096-979d-4b26a902b827"><img alt="F9 Admin Moderation" src="https://github.com/user-attachments/assets/5a0c6adc-0946-4096-979d-4b26a902b827" /></a>
 
