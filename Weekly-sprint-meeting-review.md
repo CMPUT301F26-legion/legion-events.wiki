@@ -53,7 +53,20 @@ Everyone, for their own part: KDoc and a header comment on every new file, unit 
 
 ### Sprint 6: November 19 to November 26
 - **Planned:** finish the remaining stories: Part A booking flow (US 01.04.01, 01.04.02, 02.11.01, 01.05.01); Part B reservation notification and ratings (US 01.05.02, 01.13.01); Part D messaging, filters, and WOW (US 02.12.01, 01.01.02, WOW-01); Part F images, logs, and admin as owner/entrant (US 03.03.01, 03.06.01, 03.08.01, 03.12.01, 03.11.01).
-- **Done (merged so far):** #104 owner reservations: booked-dates calendar, Active/Past/Cancelled tabs, accept and reject, and `firestore.rules` in the repo (US 02.06.01, 02.07.01, 02.07.02, 02.07.03, 02.08.01); updated the S19 admin mockup in Figma to match the app.
+- **Done (merged):** #104 owner reservations: booked-dates calendar, Active/Past/Cancelled tabs, accept and reject, and `firestore.rules` in the repo (US 02.06.01, 02.07.01, 02.07.02, 02.07.03, 02.08.01); updated the S19 admin mockup in Figma to match the app. #106 rate a campsite (US 01.13.01). #107 lottery draw and notification fix after the Part 3 demo. #108 S19 Images tab (US 03.06.01, 03.03.01). #109 owners can edit a lottery until registration closes (US 02.04.06 fix from the Part 3 demo). #110 S20 Admin logs (US 03.08.01, 03.12.01) and admin acting as entrant and owner (US 03.11.01).
+- **Review:** Sprint review for the week of November 23 on the Part 3 TA feedback page.
+
+### Sprint 7: November 26 to November 30 (final checkpoint)
+- **Planned:** finish Parts A and D and the six new stories from the updated project description (US 01.08.02, 01.13.02, 01.14.01, 02.04.08, 03.09.01, 03.10.01); test everything and update the wiki.
+- **Done (merged):**
+  - Part A booking flow: #120 booking offers backend, #122 booking flow screens S08 and S08b, #123 review fixes (US 01.04.01, 01.04.02, 02.11.01, 01.05.01).
+  - Part B: #113 private chat and profile pictures (US 01.14.01, 01.08.02), #128 reviews (US 01.13.02).
+  - Part D: #125 owner messaging (US 02.12.01), #126 filters by location, date, and guests (US 01.01.02), #127 Accessibility mode (WOW-01).
+  - Part E: #124 and #138 Account disabled screen, shown as soon as an admin removes the open account; #131, #132, #133 shared lotteries (US 02.04.08).
+  - Part F: #111 End registration now; #112 draw failures logged; #129 and #130 admins remove ratings and reviews (US 03.09.01, 03.10.01).
+  - Fixes from final testing: #134 owner Messages loading; #135 ratings and reviews shown on campsite details; #136 and #137 wording and a dead placeholder; #139 conversation rules; #140 intent tests on short screens; #141 and #142 owner chats started from S17 so they appear in the admin log, Large controls made distinct from Large text, one remove button per admin profile card, and new intent tests for live admin removal and notification opt-out; #143 Open in Maps; #144 date filter hides nights already booked; #145 profile deletion releases waitlists and stays; #146 phone notifications for new Inbox items; #147 notices only for undrawn lotteries.
+  - Docs: #148 UML and #149 CRC cards updated to the final code; Tests wiki page.
+- **Result:** all 66 user stories and WOW-01 are implemented, and every story issue is closed. Unit, intent, and Firestore rules tests all pass on `main` (see the Tests page).
 
 ## Meeting notes
 MEETING SEP 24:
@@ -107,16 +120,9 @@ We discussed about our current progress, decided to Update CRC cards and user in
 
 
 
+MEETING NOV 19:
 
-
-
-
-
-
-
-
-
-
-
-
-
+Part 3 demo with the TA.
+TA feedback from the demo: an owner could not edit a lottery once registration opened, and the lottery draw never produced winners.
+TA said the Part 4 demo will be short, and each of us will be asked conceptual questions, such as how the controllers work, how a part is designed, and our plans going forward.
+Follow-up: lottery editing fixed in #109, the draw fixed in #107, and the intent tests listed on the Tests wiki page.

@@ -185,3 +185,29 @@ Owners are proposed from the Part 4 split; confirm them at the next meeting.
 | Jus1inLi | Close #60. Add the admin images and logs diagram to the wiki. Update the S19 and S20 mockup text. As integration lead: run the full unit and intent test suites before the deadline. |
 | Jiawen Sun (SturkaCircutz) | Backlog cleanup: milestones on every issue, and assignees on closed issues. Update the overview UML. Keep the TA feedback page current. Start the Contributions: Part 4 page. |
 | Everyone | If Part A or Part D is blocked, raise it at the next meeting so the stories can be rebalanced before the demo. Prepare and rehearse the final demo (under 5 minutes, live app, with a backup video), and test the projector the week before. |
+
+---
+
+# Final Status: November 30, 2026
+
+Status is taken from `main` and the GitHub issues on November 30, before the final demo.
+
+## Addressing Part 3 Feedback
+
+| Feedback item | Status | Evidence (November 30) |
+|---|---|---|
+| Close the correct user stories and keep the backlog consistent | Done | All 66 user stories and WOW-01 are implemented and their issues are closed: the original 60 plus the six new stories (#114 to #119). No issues or pull requests are open. |
+| Standardize the comment format (KDoc) across all files | Done | Every source file has the standard header comment (Purpose, Role, Outstanding issues), and public classes and methods use KDoc. |
+| Add intent tests for completed user stories | Done | 94 intent tests in 28 classes cover every screen. The full suite passed on November 29 (92 of 92; two Open in Maps tests were added on November 30). The Tests page maps each test class to its screens and user stories. |
+| Fix the broken images and links on the UI mockups wiki page | Done | All images and storyboard attachments load. |
+| Update the UI mockups and storyboards | Done | The mockups page now describes the S19 Images and Ratings tabs, S20 logs, messaging from S17, shared lotteries, and S11b Accessibility settings, and the requirements coverage tables list the six new stories. |
+| Update the UML section of the wiki | Done | The UML diagrams (#148) and CRC cards (#149) were updated to the final code on November 30. |
+| List individual contributions and linked PRs in sprint reviews | Done | Sprint 7 on the Weekly Sprint Meetings page and the Contributions: Part 4 page list each member's stories and pull requests. |
+
+## Part 3 Demo Issues
+
+| Issue raised at the November 19 demo | Fix |
+|---|---|
+| An owner could not edit a lottery after it was created | #109: owners can edit a lottery until registration closes; the start date and campsites lock once entrants have joined. #111 adds "End registration now" on S16. |
+| The lottery draw never produced winners | #107: the owner's open app draws the winners after registration closes. #112 logs draw failures and stops retrying permanent ones. |
+| No intent tests | Intent tests existed before the Part 3 deadline; they are now listed by screen and user story on the Tests page. |

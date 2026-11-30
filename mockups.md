@@ -23,17 +23,19 @@ S06b shows "You joined the waiting list. Good luck in the draw!" and a "View my 
 
 ### Campsite Owner Screens (S12 to S18)
 S12 Owner dashboard, S13 Add or edit campsite, S14 Campsite details and QR code, S15 Create or edit lottery, S16 Lottery management, S17 Owner reservations, S18 Owner notifications.
-S18 sends a notice (up to 1000 characters) to everyone on one of the owner's lottery waiting lists, and its Sent history lists every notice with its lottery, date, and recipient count. The Message tab is for a later part (US 02.12.01).
+S18 sends a notice (up to 1000 characters) to everyone on one of the owner's lottery waiting lists, and its Sent history lists every notice with its lottery, date, and recipient count. S17's Active bookings have a **Message** button that opens a private chat with that booking's entrant (US 02.12.01); owners can only start a chat with an entrant who has a requested or confirmed booking at their campsite. Shared lotteries (US 02.04.08): on S15 an owner can invite other owners' campsites, and the invited owner accepts or declines on the Lotteries tab under Invitations.
 
 [![Owner screens S12 to S18](images/mockups/mockups-owner-S12-S18.png)](images/mockups/mockups-owner-S12-S18.png)
 
 ### Admin Screens (S19 to S20)
 S19 Browse and remove campsites, profiles and images. S20 Notification and message logs.
-Admins open S19 from "Admin dashboard" on S11 and can still use the entrant and owner screens. The admin bottom bar has Campsites, Profiles, and Logs tabs.
+Admins open S19 from "Admin dashboard" on S11 and can still use the entrant and owner screens. The admin bottom bar has Campsites, Profiles, Images, Ratings, and Logs tabs.
 - **Campsites (US 03.04.01):** every listing, including removed ones, with search by name, location, or owner.
 - **Campsite details (US 03.01.01):** "Remove listing" asks for confirmation, then hides the campsite from search. The owner cannot list it again.
-- **Profiles (US 03.05.01, 03.02.01, 03.07.01):** every user labelled Admin, Owner, or Entrant, with search. "Remove profile" disables the account. "Remove owner" disables the account and removes all of the owner's campsites. Admin accounts cannot be removed.
-- Still planned: "Remove image" and "Remove picture" (US 03.03.01, 03.06.01) and the S20 logs (US 03.08.01, 03.12.01).
+- **Profiles (US 03.05.01, 03.02.01, 03.07.01):** every user labelled Admin, Owner, or Entrant, with search. Each card has one button. A user with active campsites gets "Remove owner", which disables the account and removes all of their campsites, so no listing outlives its owner. Everyone else gets "Remove profile", which disables the account. A removed user's open app switches to "Account disabled" right away. Admin accounts cannot be removed.
+- **Images (US 03.06.01, 03.03.01):** every uploaded campsite photo and profile picture, with who uploaded it. "Remove image" asks for confirmation, then deletes it everywhere it is shown.
+- **Ratings (US 03.09.01, 03.10.01):** every campsite rating with its star score and review. "Remove rating" deletes the score and the review and updates the campsite's average. "Remove review" deletes only the written review; the score stays.
+- **S20 Logs (US 03.08.01, 03.12.01):** a Notifications tab with every lottery result, cancellation, and owner notice sent to entrants, and a Messages tab with every message an owner sent to an entrant, newest first, with sender, recipient, and time.
 
 [![Admin screens S19 to S20](images/mockups/mockups-admin-S19-S20.png)](images/mockups/mockups-admin-S19-S20.png)
 
@@ -142,6 +144,9 @@ User stories: US 03.01.01, 03.02.01, 03.03.01, 03.04.01, 03.05.01, 03.06.01, 03.
 | US 01.11.01 | See app policy and guidelines | S01, S11 | F5 |
 | US 01.12.01 | View campsite details by scanning QR code | S05, S21 #15, S21 #16 | F1 |
 | US 01.13.01 | Give a rating for a campsite | S10, S10c | F4 |
+| US 01.13.02 | Post a review for a campsite | S10c, S04 | F4 |
+| US 01.08.02 | Add, update, or remove my profile image | S11 | F5 |
+| US 01.14.01 | Message the campsite owner for a reservation I have | S04, Messages, Chat | F4 |
 | WOW | Accessibility Mode: colour blind, text size, control size | S11b, S11c, S21 #19 | F5 |
 
 ### Campsite Owner (US 02)
@@ -160,6 +165,7 @@ User stories: US 03.01.01, 03.02.01, 03.03.01, 03.04.01, 03.05.01, 03.06.01, 03.
 | US 02.04.05 | Set the number of lottery winners | S15 | F7 |
 | US 02.04.06 | Update my campsite lottery listing | S16, S15 | F7 |
 | US 02.04.07 | Optionally set a waitlist capacity | S15, S21 #3 | F7, F2 |
+| US 02.04.08 | List my campsites with other owners' campsites in one lottery | S15, Lotteries tab (Invitations) | F7 |
 | US 02.05.01 | System automatically draws winners after registration ends | S15, S16 | F7, F3 |
 | US 02.06.01 | View currently booked dates for my campsite | S17 | F8 |
 | US 02.07.01 | View active reservations | S17 | F8 |
@@ -170,18 +176,20 @@ User stories: US 03.01.01, 03.02.01, 03.03.01, 03.04.01, 03.05.01, 03.06.01, 03.
 | US 02.10.01 | Send notifications to waitlist entrants | S18, S07 | F8 |
 | US 02.10.02 | View all notifications I have sent | S18 | F8 |
 | US 02.11.01 | Entrants confirm they read rules before reserving | S13, S08b, S21 #10 | F6, F3 |
-| US 02.12.01 | Message a user who is reserving my campsite | S18 | F8 |
+| US 02.12.01 | Message a user who is reserving my campsite | S17, Chat | F8 |
 
 ### Admin (US 03)
 | User story | Requirement | Screens | Storyboard |
 |---|---|---|---|
 | US 03.01.01 | Remove registered campsites | S19 Campsite Details, S21 | F9 |
 | US 03.02.01 | Remove profiles | S19 Profiles, S21 #14 | F9 |
-| US 03.03.01 | Remove images | S19 Campsite Details, S21 | F9 |
+| US 03.03.01 | Remove images | S19 Images, S21 | F9 |
 | US 03.04.01 | Browse campsites | S19 Campsites | F9 |
 | US 03.05.01 | Browse profiles | S19 Profiles | F9 |
-| US 03.06.01 | Browse uploaded images | S19 Campsites, S19 Campsite Details | F9 |
+| US 03.06.01 | Browse uploaded images | S19 Images | F9 |
 | US 03.07.01 | Remove campsite owners that violate policy | S19 Profiles, S21 #14 | F9 |
 | US 03.08.01 | Review logs of all notifications | S20 | F9 |
 | US 03.11.01 | Act as owner or entrant with admin profile | S11, S19 profile menu | F9 |
 | US 03.12.01 | Review logs of owner to entrant messages | S20 | F9 |
+| US 03.09.01 | Remove campsite ratings that violate app policy | S19 Ratings, S21 | F9 |
+| US 03.10.01 | Remove campsite reviews that violate app policy | S19 Ratings, S21 | F9 |
