@@ -306,7 +306,7 @@ CRC cards for the CMPUT 301 project, checked against `main` on November 30, 2026
 | 2. Save name, email, and phone without overwriting other fields. | Photo |
 | 3. Save the notification opt-out. | ProfileController |
 | 4. Read, replace, or remove the profile image; retrying a save is safe. | ProfilePhotoController |
-| 5. Delete the profile and its device identity. |  |
+| 5. Delete the profile and its current owned profile photo together, then delete the device identity. |  |
 | 6. Implemented by FirebaseProfileRepository (users/{uid} and Firebase Auth). |  |
 
 ---
@@ -465,7 +465,9 @@ CRC cards for the CMPUT 301 project, checked against `main` on November 30, 2026
 |---|---|
 | 1. Load a completed stay the entrant owns and their existing rating. | RateStayController |
 | 2. Save the score and an optional one-time review, only after a completed stay. | Rating |
-| 3. Implemented by FirebaseRatingRepository. | Reservation |
+| 3. Preserve a posted review when the score changes; reject a different review from another session. | Reservation |
+| 4. Retry the same score and review without rewriting their timestamps. |  |
+| 5. Implemented by FirebaseRatingRepository. |  |
 
 ---
 
@@ -634,6 +636,7 @@ CRC cards for the CMPUT 301 project, checked against `main` on November 30, 2026
 | 1. Load the user's profile image for S11. | ProfileRepository |
 | 2. Add or replace it with a compressed JPEG; a retry reuses the same photo ID. | Photo |
 | 3. Remove it, and report failures with Retry. | ProfilePhotoSection |
+| 4. Keep image loading separate from image changes so loading does not block contact Save or Delete. | ProfileScreen |
 
 ---
 
@@ -798,8 +801,8 @@ CRC cards for the CMPUT 301 project, checked against `main` on November 30, 2026
 |---|---|
 | 1. Load a completed stay and its existing rating for S10c. | RatingRepository |
 | 2. Hold the chosen 1–5 score and optional review, and keep them when the screen is recreated. | Rating |
-| 3. Save the rating and report failures. | Reservation |
-|  | RateStayScreen |
+| 3. Save the score and review only when the user submits, and keep the draft if saving fails. | Reservation |
+| 4. Keep a posted review read-only while still allowing score changes; reload after a conflict. | RateStayScreen |
 
 ---
 
@@ -821,6 +824,7 @@ CRC cards for the CMPUT 301 project, checked against `main` on November 30, 2026
 | 2. Watch the thread's messages while the screen is visible. | Conversation |
 | 3. Keep the draft when the screen is recreated. | ChatMessage |
 | 4. Send a message; an uncertain send keeps its ID so Retry cannot duplicate it. | ChatScreen |
+| 5. Let the user discard a failed draft and write again without deleting any delivered message. |  |
 
 ---
 
